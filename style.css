@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "League Spartan", sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 100%; 
+    padding: 0;
+    background-color:  hsl(0, 0%, 100%);  
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    padding: calc(50rem/16);
+}
+
+.container .first-section {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.first-section .section-one {
+    width: 40%;
+}
+
+
+.first-section .section-one  h1{
+    width: calc(250rem/16);
+    margin-bottom: 2rem;
+    color:  hsl(300, 43%, 22%);
+    font-size: 2.4rem;
+}
+
+.first-section .section-one  p{
+    width: 80%;
+    margin-bottom: 2rem;
+    color: hsl(303, 10%, 53%);
+}
+
+.first-section .section-two{
+    align-self: flex-start;
+}
+
+.first-section .section-two .rated {
+    display: flex;
+    align-items: center;
+    background-color: hsl(300, 24%, 96%);
+    padding: 1rem 2.5rem;
+    margin: calc(20rem/16)  calc(40rem/18);
+    border-radius: 8px;
+    color: hsl(300, 43%, 22%);
+    font-weight: 700;
+}
+
+.first-section .section-two .rated img {
+    margin: 0 calc(10rem/16);
+}
+
+.star-2 {
+    transform: translateX(3rem);
+}
+
+
+.star-3 {
+    transform: translateX(6rem);
+}
+
+.container .second-section {
+    display: flex;
+}
+
+.container .second-section .card {
+    background-color: hsl(300, 43%, 22%);
+    margin: 2rem;
+    padding: 1.2rem 2.5rem;
+    border-radius: calc(10rem/16);
+    color: hsl(300, 24%, 96%);
+    font-size: calc(15rem/16);
+}
+
+
+.container .second-section .card  img {
+    margin: 1rem;
+    border-radius: 50%;
+    width: calc(50rem/16);
+    color: hsl(300, 24%, 96%);
+}
+
+.card .head {
+    display: flex;
+    align-items: center;
+}
+
+.card .head p {
+    font-weight: 700;
+}
+
+.head span {
+    display: block;
+    margin: calc(2rem/16) 0;
+    font-weight: 400;
+    color:  hsl(333, 80%, 67%);
+}
+
+
+.irene {
+    transform: translateY(2rem);
+}
+
+
+.anne {
+    transform: translateY(4rem);
+}
+
+@media (max-width: calc(768rem/16)) {
+        
+
+    .container {
+        width: 100%;
+        padding: calc(30rem/16);
+    }
+
+    .container .first-section {
+        align-self: center;
+    }
+
+    .first-section .section-one {
+        width: 100%;
+    }
+
+
+    .first-section .section-one  h1{
+        text-align: center;
+        margin: auto;
+    }
+
+    .first-section .section-one  p{
+        width: 100%;
+        text-align: center;
+        margin: calc(17rem/16) 0;
+    }
+
+
+    .first-section .section-two .rated {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 1rem auto;
+        flex-direction: row;
+        flex-wrap: wrap;
+        width: 100%;
+        text-align: center;
+    }
+
+    .rated p {
+    white-space: nowrap;
+    margin: calc(10rem/16);
+    }
+
+    .rated img {
+        margin: calc(10rem/16) 0;
+    }
+
+    .star-2,
+    .star-3 {
+        transform: unset;
+    }
+
+    .container .second-section {
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+
+    .container .second-section .card {
+        padding: 1rem;
+        margin: 1rem auto;
+    }
+
+    .irene,
+    .anne {
+        transform: unset;
+    }
+}
